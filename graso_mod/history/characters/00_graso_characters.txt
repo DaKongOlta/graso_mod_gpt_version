@@ -1,0 +1,181 @@
+# Graso Key Figures & Dynasties - v6.0 Update
+# Dynasties
+101 = {
+	name = "Maximus"
+}
+
+102 = {
+	name = "Breitmir"
+}
+
+103 = {
+	name = "Madiriqi"
+}
+
+104 = {
+	name = "von Sponheim"
+}
+
+# --- GRASO CHARACTERS ---
+867001 = {
+	# Wanzus Maximus
+	name = "Wanzus"
+	;
+	dynasty = 101;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	male = yes;
+	birth = 822.1.1;
+	diplomacy = 8;
+	martial = 6;
+	stewardship = 13;
+	intrigue = 9;
+	learning = 11;
+	trait = diligent;
+	trait = just;
+	trait = calm;
+	867.1.1 = {
+		employer = 867001;
+		add_spouse = 867004;
+		add_child = 867005;
+	}
+}
+
+867004 = {
+	name = "Helena"
+	;
+	dynasty = 101;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	female = yes;
+	birth = 825.3.3;
+	diplomacy = 12;
+	stewardship = 9;
+	trait = content;
+	trait = gregarious;
+}
+
+867005 = {
+	name = "Tiberius"
+	;
+	dynasty = 101;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	male = yes;
+	birth = 850.5.5;
+	diplomacy = 6;
+	stewardship = 8;
+	trait = ambitious;
+}
+
+867002 = {
+	# Breitbart Breitmir
+	name = "Breitbart"
+	;
+	dynasty = 102;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	male = yes;
+	birth = 830.5.10;
+	diplomacy = 4;
+	martial = 15;
+	stewardship = 6;
+	intrigue = 4;
+	learning = 5;
+	trait = brave;
+	trait = zealous;
+	trait = wrathful;
+	867.1.1 = {
+		add_spouse = 867006;
+		add_child = 867007;
+	}
+}
+
+867006 = {
+	name = "Gerhild"
+	;
+	dynasty = 102;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	female = yes;
+	birth = 832.2.2;
+	intrigue = 11;
+	trait = deceitful;
+}
+
+867007 = {
+	name = "Diether"
+	;
+	dynasty = 102;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	male = yes;
+	birth = 855.1.1;
+	martial = 10;
+	prowess = 12;
+	trait = impatient;
+}
+
+867003 = {
+	# Markules Madiriqi
+	name = "Markules"
+	;
+	dynasty = 103;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	male = yes;
+	birth = 825.9.15;
+	diplomacy = 9;
+	martial = 3;
+	stewardship = 11;
+	intrigue = 14;
+	learning = 7;
+	trait = ambitious;
+	trait = greedy;
+	trait = cynical;
+	867.1.1 = {
+		add_spouse = 867008;
+		add_child = 867009;
+	}
+}
+
+867008 = {
+	name = "Livia"
+	;
+	dynasty = 103;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	female = yes;
+	birth = 828.8.8;
+	stewardship = 14;
+	trait = content;
+	trait = gregarious;
+}
+
+867009 = {
+	name = "Valeriana"
+	;
+	dynasty = 103;
+	culture = noric_alpine;
+	faith = gruppo_graso;
+	female = yes;
+	birth = 852.4.4;
+	intrigue = 13;
+	trait = deceitful;
+}
+
+# --- HISTORICAL RIVAL ---
+1351 = {
+	# Siegfried von Sponheim
+	name = "Siegfried"
+	;
+	dynasty = 104;
+	culture = bavarian;
+	faith = catholic;
+	birth = 820.1.1;
+	trait = ambitious;
+	trait = envious;
+	867.1.1 = {
+		add_rivalry = 867001
+	}
+}

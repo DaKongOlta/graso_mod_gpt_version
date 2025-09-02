@@ -1,0 +1,83 @@
+﻿l_english:
+  # BOOKMARK
+  bm_867_graso_salt_princes: "The Salt Princes"
+  bm_867_graso_salt_princes_desc: "In the hidden valleys of the Eastern Alps, the Noric-Alpine people have endured, their culture and independence defended by their control of precious Alpine salt. In 867, power rests in the hands of three rival families: the wise Salt-Prince Wanzus Maximus, the warlike Breitbart Breitmir, and the cunning merchant Markules Madiriqi. Their fragile alliance maintains peace, but ambition and greed threaten to plunge Graso into civil war. Can you secure the legacy of salt, lead your dynasty to dominance, and guide Graso from the shadows of history?"
+
+  # CULTURE, FAITH, GOVERNMENT
+  noric_alpine: "Noric-Alpine"
+  noric_alpine_collective_noun: "Noric-Alpines"
+  ladin: "Ladin"
+  ladin_collective_noun: "Ladins"
+  
+  gruppo_graso: "Gruppo Graso"
+  gruppo_graso_adj: "Grasoan"
+  gruppo_graso_adherent: "Grasoan"
+  gruppo_graso_adherent_plural: "Grasoans"
+  gruppo_graso_desc: "The Gruppo Graso is an old, syncretic faith that blends Christian teachings with the ancient traditions of the Norici people. It venerates salt as the 'Blood of the Earth' and uses sacred herbs in ritual circles to achieve inner peace and wisdom. The consumption of Alpine Hashish is considered a virtuous act in ritualistic contexts."
+  government_salt_principality_name: "Salt Principality"
+  government_salt_principality_desc: "A unique form of government where the prince's power is balanced by the 'Council of Salt,' composed of the heads of the three founding families. Influence and diplomacy are as important here as military might."
+
+  # CULTURAL TRADITIONS
+  tradition_masters_of_herbs_name: "Masters of Herbs"
+  tradition_masters_of_herbs_desc: "The hidden plants of our valleys are sacred to us. We know their effects on body and mind and use them for rituals, medicine, and secret trade."
+  tradition_wise_smoke_circles_name: "Wise Smoke Circles"
+  tradition_wise_smoke_circles_desc: "Our culture maintains the ritual of the smoke circles, where the elders and the wise convene to hold council under the influence of sacred herbs. This practice fosters wisdom and strengthens the bonds of community."
+  tradition_alpine_resilience_name: "Alpine Resilience"
+  tradition_alpine_resilience_desc: "Centuries of defending our narrow valleys have made us masters of defense. Our castles are impregnable, and our warriors use the terrain to their full advantage."
+  tradition_salt_barons_name: "Salt Barons"
+  tradition_salt_barons_desc: "Our entire society and wealth are built on the control of 'White Gold'. We are experts in mining, trade, and the defense of our precious resources."
+
+  # DECISIONS & SCHEMES
+  restore_noricum_decision: "Restore the Kingdom of Noricum"
+  restore_noricum_decision_desc: "The scattered tribes of the Eastern Alps yearn for a unifying hand. By restoring the ancient borders of the Kingdom of Noricum, we can usher in a new era of prosperity and stability, claiming our place among the great realms of Europe."
+  restore_noricum_decision_effect_desc: "An ancient kingdom is reborn from the ashes of history."
+  
+  establish_ladin_relations_decision: "Establish Relations with the Ladins"
+  establish_ladin_relations_decision_desc: "South of our borders live the mountain people known as the Ladins. An envoy could lay the foundation for trade, friendship, or more."
+  
+  establish_secret_trade_route_scheme: "Establish Secret Trade Route"
+  open_mind_scheme: "Open the Mind"
+
+  # COUNCIL OF SALT
+  convene_the_salt_council_decision: "Convene the Council of Salt"
+  convene_the_salt_council_decision_desc: "It is time to summon the heads of the three Great Families. At the Council, we shall debate the future of Graso, pass laws, and renegotiate the balance of power."
+  graso_council.0001.t: "The Council of Salt"
+  graso_council.0001.d: "As Salt Prince, it is my duty to convene the council of the Great Families. The heads of Houses Maximus, Breitmir, and Madiriqi gather in my hall. Their faces are unreadable, their intentions hidden. Here, in the heart of Graso, the fate of our people will be decided—through diplomacy, intrigue, or open confrontation."
+  graso_council.0.a: "Let the negotiations begin."
+  
+  graso_council.0002.t: "The Council's Agenda"
+  graso_council.0002.d: "The family heads step forward, each with their own plans and demands for the future of our principality. I must weigh their ambitions carefully."
+  graso_council.0002.a: "Let us hear the demand of House Maximus."
+  graso_council.0002.b: "What does House Breitmir propose?"
+  graso_council.0002.c: "I am interested in the plans of House Madiriqi."
+  graso_council.0002.d: "The council is concluded for today."
+
+  graso_families.ambition.maximus.t: "Maximus's Ambition"
+  graso_families.ambition.maximus.d.short: "House Maximus demands a return to traditional values and a strengthening of our faith."
+  graso_families.ambition.maximus.d: "[SCOPE.GetCharacter('maximus_head').GetFirstName], head of House Maximus, rises. 'Salt Prince, our wealth must not sever us from our roots. The old rites are neglected, foreign customs creep into our valleys. I demand we reaffirm the old laws and strengthen our faith!'"
+  graso_families.ambition.maximus.a: "A wise proposal. Tradition is our foundation."
+  graso_families.ambition.maximus.b: "We must move with the times, not live in the past."
+  
+  graso_families.ambition.breitmir.t: "Breitmir's Ambition"
+  graso_families.ambition.breitmir.d.short: "House Breitmir demands investment of salt revenue into the defense of our borders."
+  graso_families.ambition.breitmir.d: "[SCOPE.GetCharacter('breitmir_head').GetFirstName], head of House Breitmir, slams a fist on the table. 'Wealth is useless if we cannot defend it! Our passes are weak, our garrisons undermanned. I demand that a portion of the salt income be directed to strengthening our mountain fortresses!'"
+  graso_families.ambition.breitmir.a: "The security of Graso is paramount. It shall be granted."
+  graso_families.ambition.breitmir.b: "We cannot afford such an expenditure."
+  
+  graso_families.ambition.madiriqi.t: "Madiriqi's Ambition"
+  graso_families.ambition.madiriqi.d.short: "House Madiriqi proposes to expand the secret trade in 'Green Gold'."
+  graso_families.ambition.madiriqi.d: "[SCOPE.GetCharacter('madiriqi_head').GetFirstName], head of House Madiriqi, smiles conspiratorially. 'The White Gold secures our tables, but the Green Gold secures our future. There are new markets beyond the mountains, yearning for the Breath of the Earth. Give me the resources, and I will increase our wealth tenfold. The risk is high, but the reward... immeasurable.'"
+  graso_families.ambition.madiriqi.a: "A bold plan. I trust in your skills."
+  graso_families.ambition.madiriqi.b: "This is too dangerous. We will stick to what we know."
+
+ # ARTIFACTS
+  artifact_graso_scepter_name: "Scepter of the Salt Prince"
+  artifact_graso_scepter_desc: "Forged from Alpine gold and crowned with an uncut salt crystal, this scepter is the symbol of rule over Graso and its wealth."
+  artifact_stone_of_oaths_name: "Stone of Oaths"
+  artifact_stone_of_oaths_desc: "This unhewn boulder, taken from the heart of the oldest salt mine, is the foundation of the Council. Upon it, the heads of the three families swear their loyalty to Graso."
+  artifact_breitbarts_horn_name: "Breitbart's War Horn"
+  artifact_breitbarts_horn_desc: "The legendary war horn of Breitbart Breitmir, carved from the horn of an Alpine ibex. Its sound is said to echo through the valleys, filling the most stalwart warriors with courage."
+  artifact_graso_pipe_name: "Ceremonial Graso Pipe"
+  artifact_graso_pipe_desc: "This intricately carved pipe, made from stone pine, is used during the 'Wise Smoke Circles'. It is considered an instrument that helps to find clarity of thought and strengthen community bonds."
+  artifact_madiriqi_ledger_name: "Madiriqi's Ledger"
+  artifact_madiriqi_ledger_desc: "A seemingly plain ledger, but its coded entries detail the secret hashish trade routes, contacts, and hidden stashes of the Madiriqi family. A tool of immense wealth and danger."

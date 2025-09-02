@@ -1,0 +1,44 @@
+tradition_wise_smoke_circles = {
+	icon = "gfx/interface/icons/culture/traditions/tradition_wise_smoke_circles.dds"
+	category = rituals
+	character_modifier = {
+		learning = 1;
+		stress_loss_factor = 0.15;
+	}
+	can_take_decision = hold_smoke_circle_decision
+}
+
+tradition_alpine_resilience = {
+	icon = tradition_mountaineer_marches
+	category = martial
+	character_modifier = {
+		hostile_scheme_resistance = 0.10;
+		defender_advantage = 3;
+	}
+	county_in_culture_modifier = {
+		fort_level = 1
+	}
+}
+
+tradition_masters_of_herbs = {
+	icon = "gfx/interface/icons/culture/traditions/tradition_masters_of_herbs.dds"
+	category = knowledge
+	character_modifier = {
+		health = small_positive;
+		intrigue = 2;
+	}
+	can_start_scheme = establish_secret_trade_route_scheme
+}
+
+tradition_salt_barons = {
+	icon = "gfx/interface/icons/culture/traditions/tradition_salt_barons.dds"
+	category = social
+	character_modifier = {
+		stewardship = 2;
+		monthly_income_mult = 0.05;
+	}
+	can_take_decision = establish_salt_monopoly_decision
+	men_at_arms_types = {
+		salt_wardens
+	}
+}

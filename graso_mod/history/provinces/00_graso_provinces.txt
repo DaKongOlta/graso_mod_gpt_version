@@ -1,0 +1,39 @@
+# This ensures our custom cultures are set at game start.
+# These entries will override the base game's history for these specific provinces.
+# Graso Core
+438 = {
+	# Salzburg -> Graso
+	culture = noric_alpine
+	religion = gruppo_graso
+}
+
+439 = {
+	# Lungau -> Salina
+	culture = noric_alpine
+	religion = gruppo_graso
+}
+
+440 = {
+	# Ennstal -> Noricum
+	culture = noric_alpine
+	religion = gruppo_graso
+}
+
+# Ladin Lands
+336 = {
+	# Inntal
+	culture = ladin
+	religion = catholic
+}
+
+337 = {
+	# Brixen
+	culture = ladin
+	religion = catholic
+}
+
+338 = {
+	# Bozen
+	culture = ladin
+	religion = catholic
+}

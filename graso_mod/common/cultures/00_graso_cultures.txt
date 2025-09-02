@@ -1,0 +1,25 @@
+# Noric-Alpine and Ladin Cultures
+noric_alpine = {
+	heritage = heritage_central_germanic
+	language = romance_group
+	ethos = ethos_stoic
+	traditions = {
+		tradition_mountaineers
+		tradition_wise_smoke_circles
+		tradition_alpine_resilience
+		tradition_masters_of_herbs
+		tradition_salt_barons
+	}
+	name_list = name_list_noric_alpine	# This now points to a file we've created
+}
+
+ladin = {
+	parent = cisalpine
+	heritage = heritage_latin
+	ethos = ethos_communal
+	traditions = {
+		tradition_land_of_the_mountains
+		tradition_pastoralists
+	}
+	name_list = name_list_italian
+}

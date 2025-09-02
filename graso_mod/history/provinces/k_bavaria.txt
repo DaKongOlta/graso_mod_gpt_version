@@ -1,0 +1,19 @@
+# FÜGE DIES AM ENDE DER DATEI HINZU ODER ERSETZE DIE EXISTIERENDEN EINTRÄGE
+# Tirol (Ladinische Kultur)
+336 = {
+	# Inntal
+	culture = ladin
+	religion = catholic
+}
+
+337 = {
+	# Brixen
+	culture = ladin
+	religion = catholic
+}
+
+338 = {
+	# Bolzano
+	culture = ladin
+	religion = catholic
+}

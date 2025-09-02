@@ -1,0 +1,76 @@
+﻿l_german:
+ # BOOKMARK
+  bm_867_graso_salt_princes: "Die Salzfürsten"
+  bm_867_graso_salt_princes_desc: "In den verborgenen Tälern der Ostalpen hat das Volk der Norisch-Alpinen überdauert, ihre Kultur und Unabhängigkeit durch die Kontrolle über das kostbare Alpensalz verteidigend. Im Jahre 867 liegt die Macht in den Händen von drei rivalisierenden Familien: dem weisen Salzfürsten Wanzus Maximus, dem kriegerischen Breitbart Breitmir und dem gerissenen Händler Markules Madiriqi. Ihre fragile Allianz sichert den Frieden, doch Ehrgeiz und Gier drohen, Graso in einen Bürgerkrieg zu stürzen. Könnt Ihr das Erbe des Salzes sichern und Eure Dynastie zur Vorherrschaft führen, oder wird Euer Volk im Schatten der aufsteigenden Mächte Europas untergehen?"
+
+ # KULTUR & GLAUBE & REGIERUNG
+  noric_alpine: "Norisch-Alpin"
+  noric_alpine_collective_noun: "Norisch-Alpinen"
+  ladin: "Ladinisch"
+  ladin_collective_noun: "Ladiner"
+  gruppo_graso: "Gruppo Graso"
+  gruppo_graso_adj: "Graso-Gläubig"
+  gruppo_graso_adherent: "Graso-Gläubiger"
+  gruppo_graso_adherent_plural: "Graso-Gläubige"
+  gruppo_graso_desc: "Der Gruppo Graso ist ein alter, synkretistischer Glaube, der christliche Lehren mit den uralten Traditionen der Noriker vermischt. Er verehrt das Salz als 'Blut der Erde' und nutzt heilige Kräuter in rituellen Zirkeln, um zu innerem Frieden und Weisheit zu gelangen. Der Konsum von Alpenhaschisch ist in rituellen Kontexten eine tugendhafte Handlung."
+  government_salt_principality_name: "Salz-Fürstentum"
+  government_salt_principality_desc: "Eine einzigartige Regierungsform, in der die Macht des Fürsten durch den 'Rat des Salzes', bestehend aus den Oberhäuptern der drei Gründerfamilien, ausbalanciert wird. Einfluss und Diplomatie sind hier ebenso wichtig wie militärische Stärke."
+
+ # KULTURELLE TRADITIONEN
+  tradition_masters_of_herbs_name: "Meister der Kräuter"
+  tradition_masters_of_herbs_desc: "Die verborgenen Pflanzen unserer Täler sind uns heilig. Wir kennen ihre Wirkung auf Körper und Geist und nutzen sie für Rituale, Medizin und den heimlichen Handel."
+  tradition_wise_smoke_circles_name: "Rauchkreise der Weisen"
+  tradition_wise_smoke_circles_desc: "Unsere Kultur pflegt das Ritual der Rauchkreise, in denen die Ältesten und Weisen zusammenkommen, um unter dem Einfluss heiliger Kräuter Rat zu halten. Diese Praxis fördert die Weisheit und stärkt die Bande der Gemeinschaft."
+  tradition_alpine_resilience_name: "Alpiner Widerstand"
+  tradition_alpine_resilience_desc: "Jahrhunderte der Verteidigung unserer engen Täler haben uns zu Meistern der Verteidigung gemacht. Unsere Burgen sind uneinnehmbar und unsere Krieger nutzen das Terrain zu ihrem Vorteil."
+  tradition_salt_barons_name: "Salzbarone"
+  tradition_salt_barons_desc: "Unsere gesamte Gesellschaft und unser Wohlstand basieren auf der Kontrolle des 'Weißen Goldes'. Wir sind Experten im Bergbau, im Handel und in der Verteidigung unserer wertvollen Ressourcen."
+  
+ # ENTSCHEIDUNGEN & SCHEMATA
+  restore_noricum_decision: "Königreich Noricum wiederherstellen"
+  restore_noricum_decision_desc: "Die zersplitterten Stämme der Ostalpen sehnen sich nach einer einigenden Hand. Indem wir die alten Grenzen des Königreichs Noricum wiederherstellen, können wir ein neues Zeitalter des Wohlstands und der Stabilität einläuten und unseren Platz unter den großen Reichen Europas beanspruchen."
+  restore_noricum_decision_effect_desc: "Ein altes Königreich wird aus der Asche der Geschichte wiedergeboren."
+  establish_ladin_relations_decision: "Beziehungen zu den Ladinern aufnehmen"
+  establish_ladin_relations_decision_desc: "Südlich unserer Grenzen lebt das Bergvolk der Ladiner. Eine Gesandtschaft könnte den Grundstein für Handel, Freundschaft oder mehr legen."
+  
+  establish_secret_trade_route_scheme: "Geheime Handelsroute etablieren"
+  open_mind_scheme: "Den Geist öffnen"
+
+ # RAT DES SALZES
+  convene_the_salt_council_decision: "Den Ratstag einberufen"
+  convene_the_salt_council_decision_desc: "Es ist an der Zeit, die Oberhäupter der drei Großen Familien zusammenzurufen. Auf dem Ratstag werden wir über die Zukunft Grasos debattieren, Gesetze erlassen und die Balance der Macht neu verhandeln."
+  graso_council.0001.t: "Der Rat des Salzes"
+  graso_council.0001.d: "Als Salzfürst ist es meine Pflicht, den Rat der Großen Familien einzuberufen. Die Oberhäupter der Maximus, Breitmir und Madiriqi versammeln sich in meiner Halle. Ihre Gesichter sind undurchdringlich, ihre Absichten verborgen. Hier, im Herzen von Graso, wird über das Schicksal unseres Volkes entschieden - durch Diplomatie, durch Intrigen oder durch offene Konfrontation."
+  graso_council.0001.a: "Mögen die Verhandlungen beginnen."
+  
+  graso_council.0002.t: "Die Tagesordnung des Rates"
+  graso_council.0002.d: "Die Familienoberhäupter treten vor, jeder mit seinen eigenen Plänen und Forderungen für die Zukunft unseres Fürstentums. Ich muss ihre Ambitionen sorgfältig abwägen."
+  graso_council.0002.a: "Hören wir uns die Forderung von Haus Maximus an."
+  graso_council.0002.b: "Was hat Haus Breitmir vorzubringen?"
+  graso_council.0002.c: "Die Pläne von Haus Madiriqi interessieren mich."
+  graso_council.0002.d: "Der Rat ist für heute beendet."
+
+  graso_families.ambition.maximus.t: "Maximus' Ambition"
+  graso_families.ambition.maximus.d: "[SCOPE.GetCharacter('maximus_head').GetFirstName], das Oberhaupt des Hauses Maximus, erhebt sich. 'Salzfürst, unser Reichtum darf uns nicht von unseren Wurzeln entfernen. Die alten Riten werden vernachlässigt, fremde Sitten schleichen sich in unsere Täler. Ich fordere, dass wir die alten Gesetze bekräftigen und unseren Glauben stärken!'"
+  graso_families.ambition.maximus.a: "Ein weiser Vorschlag. Tradition ist unser Fundament."
+  graso_families.ambition.maximus.b: "Wir müssen mit der Zeit gehen, nicht in der Vergangenheit leben."
+  
+  graso_families.ambition.breitmir.t: "Breitmirs Ambition"
+  graso_families.ambition.breitmir.d: "[SCOPE.GetCharacter('breitmir_head').GetFirstName], das Oberhaupt des Hauses Breitmir, schlägt mit der Faust auf den Tisch. 'Wohlstand ist nutzlos, wenn wir ihn nicht verteidigen können! Unsere Pässe sind schwach, unsere Garnisonen unterbesetzt. Ich fordere, dass ein Teil des Salzeinkommens direkt in die Verstärkung unserer Bergfestungen fließt!'"
+  graso_families.ambition.breitmir.a: "Die Sicherheit Grasos hat oberste Priorität. Es sei gewährt."
+  graso_families.ambition.breitmir.b: "Wir können uns eine solche Ausgabe nicht leisten."
+  
+  graso_families.ambition.madiriqi.t: "Madiriqis Ambition"
+  graso_families.ambition.madiriqi.d: "[SCOPE.GetCharacter('madiriqi_head').GetFirstName], das Oberhaupt des Hauses Madiriqi, lächelt verschwörerisch. 'Das Weiße Gold sichert unsere Tische, aber das Grüne Gold sichert unsere Zukunft. Es gibt neue Märkte jenseits der Berge, die nach dem Atem der Erde verlangen. Gebt mir die Mittel, und ich werde unseren Wohlstand verzehnfachen. Das Risiko ist hoch, aber der Gewinn... unermesslich.'"
+  graso_families.ambition.madiriqi.a: "Ein kühner Plan. Ich vertraue auf Euer Geschick."
+  graso_families.ambition.madiriqi.b: "Das ist zu gefährlich. Wir bleiben bei dem, was wir kennen."
+
+ # ARTEFAKTE
+  artifact_graso_scepter_name: "Szepter des Salzfürsten"
+  artifact_graso_scepter_desc: "Geschmiedet aus Alpengold und gekrönt von einem ungeschliffenen Salzkristall, ist dieses Szepter das Symbol der Herrschaft über Graso und seinen Reichtum."
+  artifact_stone_of_oaths_name: "Stein der Eide"
+  artifact_stone_of_oaths_desc: "Dieser unbehauene Felsbrocken aus dem Herzen der ältesten Salzmine ist das Fundament des Rates. Auf ihm schwören die Oberhäupter der drei Familien ihre Treue zu Graso."
+  artifact_breitbarts_horn_name: "Breitbarts Kriegshorn"
+  artifact_breitbarts_horn_desc: "Das legendäre Kriegshorn von Breitbart Breitmir, geschnitzt aus dem Horn eines Alpensteinbocks. Sein Klang soll durch die Täler hallen und selbst die tapfersten Krieger mit Mut erfüllen."
+  artifact_graso_pipe_name: "Zeremonielle Graso-Pfeife"
+  artifact_graso_pipe_desc: "Diese aufwendig geschnitzte Pfeife aus Zirbenholz wird bei den 'Rauchkreisen der Weisen' verwendet. Sie gilt als ein Instrument, das hilft, klare Gedanken zu fassen und die Gemeinschaft zu stärken."

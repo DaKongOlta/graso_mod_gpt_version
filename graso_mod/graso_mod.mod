@@ -1,0 +1,17 @@
+version="0.8.5"
+tags={
+	"Alternative History"
+	"Bookmarks"
+	"Character Focuses"
+	"Culture"
+	"Events"
+	"Decisions"
+	"Historical"
+	"Gameplay"
+	"Religion"
+	"Schemes"
+}
+name="graso"
+supported_version="1.16.2.3"
+archive="C:/Users/wanzd/OneDrive/Dokumente/Paradox Interactive/Crusader Kings III/mod/graso_mod/graso_mod.zip"
+path="C:/Users/wanzd/OneDrive/Dokumente/Paradox Interactive/Crusader Kings III/mod/graso_mod"

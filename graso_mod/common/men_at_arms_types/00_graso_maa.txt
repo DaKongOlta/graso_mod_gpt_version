@@ -1,0 +1,35 @@
+salt_wardens = {
+	type = heavy_infantry
+	can_recruit = {
+		culture = {
+			has_cultural_tradition = tradition_salt_barons
+		}
+	}
+	stack = 100
+	buy_cost = {
+		gold = 125
+	}
+	low_maintenance_cost = {
+		gold = 2
+	}
+	high_maintenance_cost = {
+		gold = 4
+	}
+	damage = 35
+	toughness = 30
+	pursuit = 10
+	screen = 10
+	terrain_bonus = {
+		hills = {
+			defender_damage_mult = 0.25
+		}
+		mountains = {
+			defender_damage_mult = 0.5
+		}
+	}
+	counters = {
+		skirmishers = 1.2
+		light_cavalry = 1.2
+	}
+	icon = "salt_wardens_icon"
+}

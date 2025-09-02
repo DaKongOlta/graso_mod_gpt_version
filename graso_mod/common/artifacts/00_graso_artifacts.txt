@@ -1,0 +1,48 @@
+# Graso Unique Artifacts
+
+artifact_graso_scepter = {
+	type = scepter
+	name = artifact_graso_scepter_name
+	description = artifact_graso_scepter_desc
+	icon = artifact_graso_scepter
+	base_prestige = 200
+	modifier = { monthly_prestige_mult = 0.1; vassal_opinion = 10; stewardship = 2; }
+}
+
+artifact_stone_of_oaths = {
+	type = court
+	slot = court_grandeur
+	name = artifact_stone_of_oaths_name
+	description = artifact_stone_of_oaths_desc
+	icon = artifact_stone_of_oaths
+	base_prestige = 250
+	modifier = { monthly_piety_mult = 0.15; powerful_vassal_opinion = 15; monthly_tyranny_gain_mult = -0.25; }
+}
+
+artifact_breitbarts_horn = {
+	type = weapon
+	name = artifact_breitbarts_horn_name
+	description = artifact_breitbarts_horn_desc
+	icon = artifact_breitbarts_horn
+	base_prestige = 150
+	modifier = { prowess = 4; knight_effectiveness_mult = 0.15; advantage = 5; }
+}
+
+artifact_madiriqi_ledger = {
+	type = book
+	name = artifact_madiriqi_ledger_name
+	description = artifact_madiriqi_ledger_desc
+	icon = artifact_madiriqi_ledger
+	base_prestige = 100
+	modifier = { monthly_income_mult = 0.10; intrigue_scheme_power_mult = 0.15; hostile_scheme_resistance = 10; }
+}
+
+artifact_graso_pipe = {
+	type = court
+	slot = trinket
+	name = artifact_graso_pipe_name
+	description = artifact_graso_pipe_desc
+	icon = artifact_graso_pipe
+	base_prestige = 50
+	modifier = { stress_loss_factor = 0.15; learning = 2; intrigue = 2; }
+}

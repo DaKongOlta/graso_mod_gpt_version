@@ -1,0 +1,23 @@
+salt_principality_government = {
+	color = {
+		0.7
+		0.7
+		0.85
+	}
+	vassal_limit_mult = 0.2
+	powerful_vassal_opinion = 10
+	can_be_revoked = no
+	icon = "gfx/interface/icons/governments/republican.dds"
+	potential = {
+		has_title = title:d_graso
+	}
+	possible = {
+		always = yes
+	}
+	on_succession_effect = {
+		trigger_event = {
+			id = graso_succession.0001
+			days = 3
+		}
+	}
+}

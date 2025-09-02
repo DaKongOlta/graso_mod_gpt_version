@@ -1,0 +1,75 @@
+# Graso Modifiers
+# County Modifiers
+graso_salt_deposits_modifier = {
+	icon = "gfx/interface/icons/modifiers/modifier_salt.dds"
+	development_growth_factor = 0.2
+	tax_mult = 0.1
+}
+
+rich_salt_vein_modifier = {
+	icon = "gfx/interface/icons/modifiers/modifier_rich_vein.dds"
+	tax_mult = 0.25
+	is_good = yes
+}
+
+long_winter_modifier = {
+	icon = "gfx/interface/icons/modifiers/modifier_harsh_winter.dds"
+	development_growth_factor = -0.5
+	supply_limit_mult = -0.2
+	is_good = no
+}
+
+salt_mine_sabotaged_modifier = {
+	icon = "gfx/interface/icons/modifiers/modifier_salt_mine_sabotaged.dds"
+	tax_mult = -0.5
+	development_growth_factor = -0.5
+	is_good = no
+}
+
+salt_mine_collapsed_modifier = {
+	icon = "gfx/interface/icons/modifiers/modifier_mine_collapse.dds"
+	tax_mult = -0.75
+	development_growth_factor = -1
+	garrison_size_mult = -0.5
+	is_good = no
+}
+
+# Character Modifiers
+council_influence_high = {
+	icon = "gfx/interface/icons/modifiers/modifier_council_influence.dds"
+	vassal_opinion = 15
+	monthly_prestige_mult = 0.1
+	is_good = yes
+}
+
+council_influence_medium = {
+	icon = "gfx/interface/icons/modifiers/modifier_council_influence.dds"
+	vassal_opinion = 5
+	is_good = yes
+}
+
+council_influence_low = {
+	icon = "gfx/interface/icons/modifiers/modifier_council_influence.dds"
+	vassal_opinion = -15
+	monthly_tyranny_gain_mult = 0.1
+	is_good = no
+}
+
+secret_trade_route_income = {
+	icon = "gfx/interface/icons/modifiers/modifier_secret_trade.dds"
+	monthly_income_mult = 0.25
+	is_good = yes
+}
+
+blessed_by_nikolaus_modifier = {
+	icon = "gfx/interface/icons/modifiers/modifier_blessed.dds"
+	all_stats = 1
+	is_good = yes
+}
+
+punished_by_krampus_modifier = {
+	icon = "gfx/interface/icons/modifiers/modifier_punished.dds"
+	all_stats = -1
+	stress_gain_mult = 0.1
+	is_good = no
+}

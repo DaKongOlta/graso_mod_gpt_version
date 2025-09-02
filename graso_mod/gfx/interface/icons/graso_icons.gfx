@@ -1,0 +1,51 @@
+spriteTypes = {
+	# Faith Icon
+	spriteType = {
+		name = "GFX_faith_gruppo_graso"
+		texturefile = "gfx/interface/icons/faiths/faith_gruppo_graso.dds"
+	}
+	# Cultural Tradition Icons
+	spriteType = {
+		name = "GFX_tradition_masters_of_herbs"
+		texturefile = "gfx/interface/icons/culture/traditions/tradition_masters_of_herbs.dds"
+	}
+	spriteType = {
+		name = "GFX_tradition_wise_smoke_circles"
+		texturefile = "gfx/interface/icons/culture/traditions/tradition_wise_smoke_circles.dds"
+	}
+	spriteType = {
+		name = "GFX_tradition_salt_barons"
+		texturefile = "gfx/interface/icons/culture/traditions/tradition_salt_barons.dds"
+	}
+	# Decision Icons
+	spriteType = {
+		name = "GFX_decision_restore_noricum"
+		texturefile = "gfx/interface/icons/decisions/decision_restore_noricum.dds"
+	}
+	# Artifact Icons
+	spriteType = {
+		name = "GFX_artifact_graso_scepter"
+		texturefile = "gfx/interface/icons/artifacts/artifact_graso_scepter.dds"
+	}
+	spriteType = {
+		name = "GFX_artifact_stone_of_oaths"
+		texturefile = "gfx/interface/icons/artifacts/artifact_stone_of_oaths.dds"
+	}
+	spriteType = {
+		name = "GFX_artifact_breitbarts_horn"
+		texturefile = "gfx/interface/icons/artifacts/artifact_breitbarts_horn.dds"
+	}
+	# Modifier Icons
+	spriteType = {
+		name = "GFX_modifier_council_influence_high"
+		texturefile = "gfx/interface/icons/modifiers/modifier_council_influence.dds"
+	}
+	spriteType = {
+		name = "GFX_modifier_council_influence_medium"
+		texturefile = "gfx/interface/icons/modifiers/modifier_council_influence.dds"
+	}
+	spriteType = {
+		name = "GFX_modifier_council_influence_low"
+		texturefile = "gfx/interface/icons/modifiers/modifier_council_influence.dds"
+	}
+}

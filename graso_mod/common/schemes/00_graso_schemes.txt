@@ -1,0 +1,112 @@
+# Graso Unique Schemes
+sabotage_salt_production_scheme = {
+	category = intrigue
+	is_hostile = yes
+	target_type = title
+	target_selection = realm_characters
+	target_filter = is_landed
+	can_be_blocked = yes
+	can_start_trigger = {
+		is_graso_ruler_trigger = yes
+		scope:target = {
+			is_powerful_vassal_of = root
+			OR = {
+				dynasty = dynasty:dynn_maximus
+				dynasty = dynasty:dynn_breitmir
+				dynasty = dynasty:dynn_madiriqi
+			}
+		}
+	}
+	on_success = {
+		scope:target = {
+			capital_county = {
+				add_county_modifier = {
+					modifier = salt_mine_sabotaged_modifier
+					years = 5
+				}
+			}
+			add_opinion = {
+				modifier = opinion_sabotaged_me
+				target = scope:actor
+			}
+		}
+		scope:actor = {
+			add_intrigue_lifestyle_xp = 250
+		}
+	}
+	on_fail = {
+		scope:actor = {
+			add_stress = medium
+		}
+	}
+	on_critical_fail = {
+		scope:actor = {
+			add_stress = high
+			scope:target = {
+				add_rival = scope:actor
+				add_hook_on = {
+					type = blackmail
+					character = scope:actor
+				}
+			}
+		}
+	}
+}
+
+# ... (Andere Schemata wie establish_secret_trade_route_scheme bleiben erhalten)
+establish_secret_trade_route_scheme = {
+	category = intrigue
+	is_hostile = no
+	target_type = title
+	target_selection = characters
+	target_filter = foreign_ruler
+	can_be_blocked = no
+	can_start_trigger = {
+		scope:actor = {
+			is_graso_ruler_trigger = yes
+			any_held_title = {
+				any_county = {
+					any_holding_in_county = {
+						has_building_or_higher = building_secret_hashish_lab
+					}
+				}
+			}
+		}
+	}
+	on_success = {
+		scope:actor = {
+			add_character_modifier = {
+				modifier = secret_trade_route_income
+				years = 20
+			}
+			;
+			add_gold = 500
+		}
+		scope:target = {
+			add_opinion = {
+				modifier = opinion_secret_trade_deal
+				target = scope:actor
+			}
+		}
+	}
+	on_fail = {
+		scope:actor = {
+			add_stress = medium;
+			add_gold = -150
+		}
+	}
+	on_critical_fail = {
+		scope:actor = {
+			add_stress = high;
+			add_prestige = -250;
+			scope:target = {
+				add_rival = scope:actor
+			}
+			;
+			add_hook_on = {
+				type = blackmail
+				character = scope:actor
+			}
+		}
+	}
+}

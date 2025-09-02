@@ -1,0 +1,27 @@
+# Duchy of Graso and its counties
+d_graso = {
+	867.1.1 = {
+		holder = 867001		# Wanzus Maximus
+		government = salt_principality_government
+	}
+	culture = noric_alpine
+	de_jure_liege = e_bavaria	# Part of the East Francian realm initially
+}
+
+c_graso = {
+	867.1.1 = {
+		holder = 867001
+	}
+}
+
+c_salina = {
+	867.1.1 = {
+		holder = 867002
+	}
+}
+
+c_noricum = {
+	867.1.1 = {
+		holder = 867003
+	}
+}

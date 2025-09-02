@@ -1,0 +1,69 @@
+# Fictional Noric-Alpine Name List
+# Borrows from Latin/Roman and early German/Slavic names for flavor
+name_list_noric_alpine = {
+	male_names = {
+		Wanzus
+		Breitbart
+		Markules
+		Dariö
+		Darijo
+		Breitmann
+		Breito
+		Fabo
+		Madii
+		Markubus
+		Markerer
+		Lukass
+		Rikkard
+		Wohlus
+		Mojoe
+		Danniye
+		Hosiye
+		Lukawara
+		Valerius
+		Flavius
+		Atticus
+		Decimus
+		Lucius
+		Manius
+		Tiberius
+		Cassius
+		Quintus
+		Alaric
+		Theoderic
+		Ratpold
+		Otakar
+	}
+	female_names = {
+		Livia
+		Valeriana
+		Helena
+		Gerhild
+		Hereswitha
+		Matilda
+		Theodora
+		Aurelia
+		Flavia
+		Drusilla
+		Iunia
+		Antonia
+		Prima
+		Secunda
+		Tertia
+	}
+	dynasty_names = {
+		Maximus
+		Breitmir
+		Madiriqi
+		Sponheim
+		von Eppenstein
+		von Traungau
+		de Carantania
+		Alpinius
+		Noricus
+		Salinus
+		Tauriscus
+		Schmosingerr
+	}
+}
+

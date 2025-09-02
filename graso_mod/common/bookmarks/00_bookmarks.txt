@@ -1,0 +1,44 @@
+# Graso Bookmark - 867
+bookmark_group_867 = {
+	bookmarks = {
+		bm_867_vikings
+		bm_867_the_great_adventurers
+		bm_867_graso_salt_princes		# Unser Lesezeichen
+		bm_867_the_carolingians
+		bm_867_the_iberian_struggle
+		bm_867_rurik_the_troublemaker
+	}
+}
+
+bm_867_graso_salt_princes = {
+	name = "bm_867_graso_salt_princes"
+	desc = "bm_867_graso_salt_princes_desc"
+	date = 867.1.1
+	default_character = {
+		id = 867001
+	}	# Wanzus Maximus
+	character = {
+		id = 867001;
+		position = {
+			3420
+			4400
+		}
+	}
+	character = {
+		id = 867002;
+		position = {
+			3350
+			4400
+		}
+	}
+	character = {
+		id = 867003;
+		position = {
+			3385
+			4350
+		}
+	}
+	weight = {
+		value = 200
+	}
+}

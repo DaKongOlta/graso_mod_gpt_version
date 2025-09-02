@@ -1,0 +1,79 @@
+# Decisions for Graso v6.0
+
+# --- GRÜNDUNGS- & LATE-GAME-ENTSCHEIDUNGEN ---
+found_principality_of_graso_decision = {
+	major = yes
+	title = "found_principality_of_graso_decision"
+	desc = "found_principality_of_graso_decision_desc"
+	icon = "gfx/interface/icons/decisions/decision_found_kingdom.dds"
+	
+	is_shown = {
+		is_graso_ruler_trigger = yes
+		has_title = title:d_graso
+		NOT = { has_government = salt_principality_government }
+	}
+	is_valid = { prestige_level >= 3; gold >= 500; is_independent = yes; controls_title_province_completely = title:d_graso }
+	effect = {
+		custom_tooltip = "found_principality_of_graso_decision_effect_desc"
+		change_government = salt_principality_government
+		trigger_event = { id = graso_council.1001 }
+	}
+}
+
+restore_noricum_decision = {
+	major = yes
+	title = "restore_noricum_decision"
+	desc = "restore_noricum_decision_desc"
+	icon = "gfx/interface/icons/decisions/decision_restore_noricum.dds"
+	is_shown = { is_graso_ruler_trigger = yes; has_government = salt_principality_government }
+	is_valid = { prestige_level >= 5; gold >= 2000; piety >= 1000; controls_title_province_completely = title:d_carinthia; controls_title_province_completely = title:d_styria; controls_title_province_completely = title:d_graso; NOT = { has_global_flag = noricum_restored } }
+	effect = {
+		custom_tooltip = "restore_noricum_decision_effect_desc"
+		set_global_flag = noricum_restored
+		create_title_and_vassalize_de_jure = { title = k_noricum }
+		title:d_graso = { set_de_jure_liege_title = title:k_noricum }
+		add_prestige = 2500
+		every_vassal = { limit = { is_graso_culture_or_faith_trigger = yes }; add_opinion = { modifier = opinion_restored_noricum target = root } }
+		trigger_event = { id = graso_events.0100 }
+	}
+}
+
+# --- RAT & AKTIVITÄTEN ---
+convene_the_salt_council_decision = {
+	major = yes
+	title = "convene_the_salt_council_decision"
+	desc = "convene_the_salt_council_decision_desc"
+	icon = decision_court_event_feast
+	is_shown = { has_government = salt_principality_government }
+	is_valid = { NOT = { has_character_flag = salt_council_cooldown } }
+	effect = {
+		add_character_flag = { flag = salt_council_cooldown years = 5 }
+		trigger_event = { id = graso_council.0001 }
+	}
+}
+
+hold_smoke_circle_decision = {
+	title = "hold_smoke_circle_decision"
+	desc = "hold_smoke_circle_decision_desc"
+	icon = decision_meditate_in_seclusion
+	is_shown = { culture = { has_cultural_tradition = tradition_wise_smoke_circles } }
+	is_valid = { is_at_peace = yes; NOT = { is_in_activity = yes } }
+	effect = {
+		custom_tooltip = "hold_smoke_circle_decision_effect_desc"
+		start_activity = { type = activity_wise_smoke_circle }
+	}
+}
+
+# --- AUSSENPOLITIK ---
+establish_ladin_relations_decision = {
+	title = "establish_ladin_relations_decision"
+	desc = "establish_ladin_relations_decision_desc"
+	icon = decision_found_holy_order
+	is_shown = { is_graso_ruler_trigger = yes; any_neighbor_province = { culture = culture:ladin } }
+	is_valid = { NOT = { has_global_flag = ladin_relations_established }; gold >= 250 }
+	effect = {
+		subtract_gold = 250
+		set_global_flag = { flag = ladin_relations_established years = 20 }
+		trigger_event = { id = graso_world.0001 }
+	}
+}

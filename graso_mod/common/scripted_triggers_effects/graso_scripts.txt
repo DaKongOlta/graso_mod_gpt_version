@@ -1,0 +1,47 @@
+# Graso Common Scripts v6.0
+is_graso_ruler_trigger = {
+	has_title = title:d_graso
+}
+
+is_council_member_trigger = {
+	is_powerful_vassal_of = liege
+	OR = {
+		dynasty = dynasty:dynn_maximus;
+		dynasty = dynasty:dynn_breitmir;
+		dynasty = dynasty:dynn_madiriqi
+	}
+}
+
+is_graso_culture_or_faith_trigger = {
+	OR = {
+		culture = culture:noric_alpine;
+		faith = faith:gruppo_graso
+	}
+}
+
+save_graso_family_heads_as_scopes_effect = {
+	any_living_character = {
+		limit = {
+			dynasty = dynasty:dynn_maximus;
+			is_landed = yes
+		}
+		;
+		save_scope_as = maximus_head
+	}
+	any_living_character = {
+		limit = {
+			dynasty = dynasty:dynn_breitmir;
+			is_landed = yes
+		}
+		;
+		save_scope_as = breitmir_head
+	}
+	any_living_character = {
+		limit = {
+			dynasty = dynasty:dynn_madiriqi;
+			is_landed = yes
+		}
+		;
+		save_scope_as = madiriqi_head
+	}
+}

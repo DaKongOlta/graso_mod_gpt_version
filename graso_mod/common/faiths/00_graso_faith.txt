@@ -1,0 +1,42 @@
+gruppo_graso = {
+	family = christianity
+	parent = catholic
+	graphical_faith = insular_gfx
+	color = {
+		0.6
+		0.8
+		0.6
+	}
+	icon = tenet_communion	# Temporäres Vanilla-Icon, um Fehler zu vermeiden
+	doctrine_heresy = heresy_fundamentalist
+	religious_head = head_of_faith_none
+	doctrines = {
+		doctrine_gender_equal
+		doctrine_marriage_monogamous
+		doctrine_divorce_allowed
+		doctrine_bastardy_legitimization
+		doctrine_consanguinity_cousins
+		doctrine_main_pluralism_righteous
+		doctrine_main_theism_monotheism
+		doctrine_main_esotericism_yes
+		doctrine_main_rite_pluralist
+		doctrine_main_religious_attitude_pluralistic
+		doctrine_marriage_no_consorts_concubines
+		doctrine_divorce_always_allowed
+		doctrine_marriage_type_lay_clergy
+		doctrine_clergy_no_clergy
+		doctrine_clergy_gender_both
+		doctrine_clergy_function_control
+		doctrine_crime_witchcraft_accepted
+		doctrine_crime_kinslaying_close_kin_criminal
+		doctrine_crime_sodomy_shunned
+		doctrine_crime_deviant_behavior_shunned
+		doctrine_crime_male_adultery_shunned
+		doctrine_crime_female_adultery_shunned
+	}
+	tenets = {
+		tenet_communion
+		tenet_ritual_celebrations
+		tenet_gnosticism
+	}
+}

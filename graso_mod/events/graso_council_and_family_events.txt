@@ -1,0 +1,182 @@
+namespace = graso_council
+namespace = graso_family
+# === DER RAT DES SALZES - EVENT-KETTE ===
+# Stage 1: Der Ratstag wird einberufen
+graso_council.0001 = {
+	type = character_event
+	title = "graso_council.0001.t"
+	desc = "graso_council.0001.d"
+	background = "gfx/event_pictures/event_salt_council.dds"
+	is_triggered_only = yes
+	immediate = {
+		save_graso_family_heads_as_scopes_effect = yes
+	}
+	option = {
+		name = "graso_council.0001.a"
+		trigger_event = {
+			id = graso_council.0002
+		}
+	}
+}
+
+# Stage 2: Die Tagesordnung
+graso_council.0002 = {
+	type = character_event
+	title = "graso_council.0002.t"
+	desc = "graso_council.0002.d"
+	background = "gfx/event_pictures/event_salt_council.dds"
+	is_triggered_only = yes
+	# Dynamische Option für jede Familie, die NICHT der Spieler ist
+	option = {
+		# Maximus' Ambition
+		name = "graso_families.0010.t"
+		is_shown = {
+			exists = scope:maximus_head
+			scope:maximus_head != root
+		}
+		custom_tooltip = "graso_families.0010.d.short"
+		trigger_event = {
+			id = graso_families.0010
+		}
+	}
+	option = {
+		# Breitmir's Ambition
+		name = "graso_families.0020.t"
+		is_shown = {
+			exists = scope:breitmir_head
+			scope:breitmir_head != root
+		}
+		custom_tooltip = "graso_families.0020.d.short"
+		trigger_event = {
+			id = graso_families.0020
+		}
+	}
+	option = {
+		# Madiriqi's Ambition
+		name = "graso_families.0030.t"
+		is_shown = {
+			exists = scope:madiriqi_head
+			scope:madiriqi_head != root
+		}
+		custom_tooltip = "graso_families.0030.d.short"
+		trigger_event = {
+			id = graso_families.0030
+		}
+	}
+	option = {
+		name = "graso_council.0002.d"
+		add_prestige = 50
+	}
+}
+
+# --- FAMILIEN-AMBITIONEN EVENTS ---
+# Diese Events werden nun vom Ratstag ausgelöst.
+# Maximus will Tradition
+graso_families.0010 = {
+	type = character_event
+	title = "graso_families.0010.t"
+	desc = "graso_families.0010.d"
+	is_triggered_only = yes
+	option = {
+		# Zustimmen
+		name = "graso_families.0010.a"
+		add_piety = 150
+		scope:maximus_head = {
+			add_character_modifier = {
+				modifier = council_influence_high
+				duration = 3650
+			}
+		}
+		add_opinion = {
+			target = scope:maximus_head
+			modifier = opinion_supported_ambition
+		}
+	}
+	option = {
+		# Ablehnen
+		name = "graso_families.0010.b"
+		scope:maximus_head = {
+			add_opinion = {
+				modifier = opinion_refused_council_request
+				target = root
+			}
+		}
+		add_stress = 10
+	}
+}
+
+# Breitmir will Militär
+graso_families.0020 = {
+	type = character_event
+	title = "graso_families.0020.t"
+	desc = "graso_families.0020.d"
+	is_triggered_only = yes
+	option = {
+		# Zustimmen
+		name = "graso_families.0020.a"
+		is_valid_showing_failures_only = {
+			gold >= 300
+		}
+		subtract_gold = 300
+		scope:breitmir_head = {
+			add_character_modifier = {
+				modifier = council_influence_high
+				duration = 3650
+			}
+		}
+		add_opinion = {
+			target = scope:breitmir_head
+			modifier = opinion_supported_ambition
+		}
+		# Gibt dem Haus Breitmir einen temporären Bonus zum Ausheben von Truppen
+		scope:breitmir_head = {
+			add_character_modifier = {
+				modifier = military_support_modifier
+				years = 10
+			}
+		}
+	}
+	option = {
+		# Ablehnen
+		name = "graso_families.0020.b"
+		scope:breitmir_head = {
+			add_opinion = {
+				modifier = opinion_refused_council_request
+				target = root
+			}
+		}
+	}
+}
+
+# Madiriqi will Handel
+graso_families.0030 = {
+	type = character_event
+	title = "graso_families.0030.t"
+	desc = "graso_families.0030.d"
+	is_triggered_only = yes
+	option = {
+		# Zustimmen
+		name = "graso_families.0030.a"
+		start_scheme = establish_secret_trade_route_scheme
+		scope:madiriqi_head = {
+			add_character_modifier = {
+				modifier = council_influence_high
+				duration = 3650
+			}
+		}
+		add_opinion = {
+			target = scope:madiriqi_head
+			modifier = opinion_supported_ambition
+		}
+	}
+	option = {
+		# Ablehnen
+		name = "graso_families.0030.b"
+		scope:madiriqi_head = {
+			add_opinion = {
+				modifier = opinion_refused_council_request
+				target = root
+			}
+		}
+	}
+}

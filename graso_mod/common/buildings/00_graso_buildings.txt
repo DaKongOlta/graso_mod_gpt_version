@@ -1,0 +1,87 @@
+# Graso Unique Buildings
+building_fortified_salt_mine = {
+	type = castle_holding
+	can_construct = {
+		holding = {
+			has_holding_modifier = graso_salt_deposits_modifier
+		}
+	}
+	construction_time = medium_construction_time;
+	cost_gold = 400
+	levies = 250;
+	garrison = 500;
+	fort_level = 2
+	county_modifier = {
+		development_growth = 0.3
+	}
+	upgrades = {
+		building_salt_stronghold
+	}
+}
+
+building_salt_stronghold = {
+	type = castle_holding
+	construction_time = long_construction_time;
+	cost_gold = 700
+	levies = 500;
+	garrison = 1000;
+	fort_level = 4
+	county_modifier = {
+		development_growth = 0.5;
+		tax_mult = 0.15
+	}
+	upgrades = {
+		building_salt_citadel
+	}
+}
+
+building_salt_citadel = {
+	type = castle_holding
+	construction_time = very_long_construction_time;
+	cost_gold = 1200
+	levies = 1000;
+	garrison = 2000;
+	fort_level = 6
+	county_modifier = {
+		development_growth = 0.7;
+		tax_mult = 0.25
+	}
+}
+
+building_hidden_hemp_fields = {
+	type = castle_holding
+	can_construct = {
+		culture = {
+			has_cultural_tradition = tradition_masters_of_herbs
+		}
+	}
+	cost_gold = 250;
+	construction_time = short_construction_time
+	character_modifier = {
+		health = small_positive
+	}
+	upgrades = {
+		building_secret_hashish_lab
+	}
+}
+
+building_secret_hashish_lab = {
+	type = castle_holding
+	cost_gold = 500;
+	construction_time = medium_construction_time
+	character_modifier = {
+		intrigue_scheme_power_mult = 0.10;
+		stress_loss_factor = 0.1
+	}
+}
+
+building_monument_holstentor = {
+	type = duchy_capital
+	can_construct = no
+	duchy_modifier = {
+		prestige_per_month_mult = 0.20;
+		development_growth_factor = 0.3;
+		county_opinion = 15;
+		defensive_advantage = 5
+	}
+}

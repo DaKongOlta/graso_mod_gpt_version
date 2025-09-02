@@ -1,0 +1,252 @@
+# Graso Event Chains v6.0
+namespace = graso_council
+namespace = graso_families
+namespace = graso_world
+namespace = graso_setup
+namespace = graso_succession
+# === ON GAME START SETUP ===
+graso_setup.0001 = {
+	type = character_event
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		every_living_character = {
+			limit = {
+				has_landed_title = d_graso
+			}
+			# Ensure the government is set correctly on game start
+			if = {
+				limit = {
+					NOT = {
+						has_government = salt_principality_government
+					}
+				}
+				change_government = salt_principality_government
+			}
+			# Set initial influence for the main families
+			set_initial_council_influence_effect = yes
+		}
+	}
+}
+
+# === COUNCIL & FAMILY AMBITIONS ===
+# ... [The entire council event chain as provided in the last message, starting with graso_council.0001] ...
+graso_council.0001 = {
+	type = character_event
+	title = "graso_council.0001.t"
+	desc = "graso_council.0001.d"
+	background = "gfx/event_pictures/event_salt_council.dds"
+	is_triggered_only = yes
+	immediate = {
+		save_graso_family_heads_as_scopes_effect = yes
+	}
+	option = {
+		name = "graso_council.0001.a"
+		trigger_event = {
+			id = graso_council.0002
+		}
+	}
+}
+
+graso_council.0002 = {
+	type = character_event
+	title = "graso_council.0002.t"
+	desc = "graso_council.0002.d"
+	background = "gfx/event_pictures/event_salt_council.dds"
+	is_triggered_only = yes
+	option = {
+		name = "graso_families.ambition.maximus.t"
+		is_shown = {
+			exists = scope:maximus_head;
+			scope:maximus_head != root
+		}
+		trigger_event = {
+			id = graso_families.0010
+			target = scope:maximus_head
+		}
+	}
+	option = {
+		name = "graso_families.ambition.breitmir.t"
+		is_shown = {
+			exists = scope:breitmir_head;
+			scope:breitmir_head != root
+		}
+		trigger_event = {
+			id = graso_families.0020
+			target = scope:breitmir_head
+		}
+	}
+	option = {
+		name = "graso_families.ambition.madiriqi.t"
+		is_shown = {
+			exists = scope:madiriqi_head;
+			scope:madiriqi_head != root
+		}
+		trigger_event = {
+			id = graso_families.0030
+			target = scope:madiriqi_head
+		}
+	}
+	option = {
+		name = "graso_council.0002.d"
+		add_prestige = 50
+	}
+}
+
+graso_families.0010 = {
+	# Maximus's Ambition: Uphold Tradition
+	type = character_event
+	title = "graso_families.ambition.maximus.t"
+	desc = "graso_families.ambition.maximus.d"
+	is_triggered_only = yes
+	option = {
+		name = "graso_families.ambition.maximus.a"
+		root = {
+			add_piety = 150
+		}
+		add_character_modifier = {
+			modifier = council_influence_high
+			duration = 3650
+		}
+		root = {
+			add_opinion = {
+				target = this
+				modifier = opinion_supported_ambition
+			}
+		}
+	}
+	option = {
+		name = "graso_families.ambition.maximus.b"
+		add_opinion = {
+			modifier = opinion_refused_council_request
+			target = root
+		}
+		root = {
+			add_stress = 10
+		}
+	}
+}
+
+graso_families.0020 = {
+	# Breitmir's Ambition: Strengthen the Borders
+	type = character_event
+	title = "graso_families.ambition.breitmir.t"
+	desc = "graso_families.ambition.breitmir.d"
+	is_triggered_only = yes
+	option = {
+		name = "graso_families.ambition.breitmir.a"
+		is_valid_showing_failures_only = {
+			root = {
+				gold >= 300
+			}
+		}
+		root = {
+			subtract_gold = 300
+		}
+		add_character_modifier = {
+			modifier = council_influence_high
+			duration = 3650
+		}
+		root = {
+			add_opinion = {
+				target = this
+				modifier = opinion_supported_ambition
+			}
+		}
+	}
+	option = {
+		name = "graso_families.ambition.breitmir.b"
+		add_opinion = {
+			modifier = opinion_refused_council_request
+			target = root
+		}
+	}
+}
+
+graso_families.0030 = {
+	# Madiriqi's Ambition: Expand Secret Trade
+	type = character_event
+	title = "graso_families.ambition.madiriqi.t"
+	desc = "graso_families.ambition.madiriqi.d"
+	is_triggered_only = yes
+	option = {
+		name = "graso_families.ambition.madiriqi.a"
+		root = {
+			start_scheme = establish_secret_trade_route_scheme
+		}
+		add_character_modifier = {
+			modifier = council_influence_high
+			duration = 3650
+		}
+		root = {
+			add_opinion = {
+				target = this
+				modifier = opinion_supported_ambition
+			}
+		}
+	}
+	option = {
+		name = "graso_families.ambition.madiriqi.b"
+		add_opinion = {
+			modifier = opinion_refused_council_request
+			target = root
+		}
+	}
+}
+
+# === SUCCESSION CRISIS ===
+graso_succession.0001 = {
+	type = character_event
+	title = "graso_succession.0001.t"
+	desc = "graso_succession.0001.d"
+	is_triggered_only = yes
+	immediate = {
+		save_graso_family_heads_as_scopes_effect = yes
+	}
+	# Check the loyalty of the council members
+	option = {
+		name = "graso_succession.0001.a"		# Let's see who supports me.
+		if = {
+			limit = {
+				scope:breitmir_head = {
+					opinion_of = {
+						target = root
+					}
+					<
+					0
+				}
+			}
+			scope:breitmir_head = {
+				trigger_event = graso_succession.0002
+			}			# Breitmir challenges
+		}
+		else_if = {
+			limit = {
+				scope:madiriqi_head = {
+					opinion_of = {
+						target = root
+					}
+					<
+					0
+				}
+			}
+			scope:madiriqi_head = {
+				trigger_event = graso_succession.0003
+			}			# Madiriqi challenges
+		}
+		else = {
+			add_prestige = 100
+			every_powerful_vassal = {
+				limit = {
+					is_council_member_trigger = yes
+				}
+				add_opinion = {
+					modifier = opinion_smooth_succession
+					target = root
+				}
+			}
+		}
+	}
+}
+
+# ... [Placeholder events for graso_succession.0002 and .0003 for the civil war]

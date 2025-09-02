@@ -1,0 +1,20 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_evt_salt_council"
+		texturefile = "gfx/event_pictures/event_salt_council.dds"
+		masking_texture = "gfx/interface/situation_image_mask.dds"
+		allwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_evt_noricum_restored"
+		texturefile = "gfx/event_pictures/event_noricum_restored.dds"
+		masking_texture = "gfx/interface/situation_image_mask.dds"
+		allwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_evt_mountain_ritual"
+		texturefile = "gfx/event_pictures/event_mountain_ritual.dds"
+		masking_texture = "gfx/interface/situation_image_mask.dds"
+		allwaystransparent = yes
+	}
+}

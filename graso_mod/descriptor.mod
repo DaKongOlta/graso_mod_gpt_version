@@ -1,0 +1,15 @@
+version="0.8.5"
+tags={
+	"Alternative History"
+	"Bookmarks"
+	"Character Focuses"
+	"Culture"
+	"Events"
+	"Decisions"
+	"Historical"
+	"Gameplay"
+	"Religion"
+	"Schemes"
+}
+name="graso"
+supported_version="1.16.2.3"
